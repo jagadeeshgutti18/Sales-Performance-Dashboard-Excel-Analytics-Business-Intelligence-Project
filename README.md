@@ -13,26 +13,6 @@ An enterprise-grade sales performance dashboard built entirely in Microsoft Exce
 
 **Key Achievement:** Analyzed 300 transactions generating $6.77M in revenue with 50.5% profit margin across 5 regions, 5 managers, and 5 product lines.
 
-## 📸 Screenshots
-
-### Executive Dashboard
-![Executive Dashboard](<img width="1920" height="1080" alt="Screenshot 2026-02-04 at 10 44 37 PM" src="https://github.com/user-attachments/assets/2a1b118e-fd1d-4f94-9335-3e732acfd5f6" />
-)
-*High-level KPIs and performance metrics at a glance*
-
-### Monthly Trends Analysis
-![Monthly Trends](<img width="1524" height="726" alt="Screenshot 2026-02-04 at 11 02 07 PM" src="https://github.com/user-attachments/assets/7a24071c-60cc-4d69-9043-41398fbd4e32" />)
-*Time-series analysis with automated charts and growth calculations*
-
-### Regional Performance
-![Regional Analysis](<img width="1088" height="816" alt="Screenshot 2026-02-04 at 11 03 06 PM" src="https://github.com/user-attachments/assets/89938983-f32f-4b86-8ab0-14bd226c1fc7" />
-)
-*Geographic breakdown with market share visualization*
-
-### Manager Scorecards
-![Manager Performance](<img width="788" height="631" alt="Screenshot 2026-02-04 at 11 03 40 PM" src="https://github.com/user-attachments/assets/eda38107-eea2-41ba-9302-87adf85cdd0a" />
-)
-*Individual performance tracking with automated ratings*
 
 ## ✨ Key Features
 
